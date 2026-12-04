@@ -2,6 +2,8 @@
 [![Current stable version](https://img.shields.io/nuget/v/Avalonia.Templates.svg)](https://www.nuget.org/packages/Avalonia.Templates/)
 # Avalonia Templates for `dotnet new`
 
+Test, don't merge.
+
 For more information about `dotnet new` templates see [here](https://blogs.msdn.microsoft.com/dotnet/2017/04/02/how-to-create-your-own-templates-for-dotnet-new/).
 
 Want to contribute? See [DEVELOPMENT.md](DEVELOPMENT.md) for how to build, test, and add templates or parameters.
