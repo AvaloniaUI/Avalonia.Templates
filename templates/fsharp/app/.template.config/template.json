@@ -43,7 +43,7 @@
       "description": "The target version of Avalonia NuGet packages.",
       "datatype": "text",
       "replaces": "AvaloniaVersionTemplateParameter",
-      "defaultValue": "12.2.1"
+      "defaultValue": "12.2.2"
     },
     "HostIdentifier": {
       "type": "bind",
